@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\gomez\\Downloads\\pry_TDA_Arbol\\pry_TDA_Arbol\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9F03D35B-A0E0-474A-97D7-FE399E1EDFCC}|pry_TDA_Arbol\\pry_TDA_Arbol.csproj|c:\\users\\gomez\\downloads\\pry_tda_arbol\\pry_tda_arbol\\pry_tda_arbol\\frmalumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9F03D35B-A0E0-474A-97D7-FE399E1EDFCC}|pry_TDA_Arbol\\pry_TDA_Arbol.csproj|solutionrelative:pry_tda_arbol\\frmalumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F03D35B-A0E0-474A-97D7-FE399E1EDFCC}|pry_TDA_Arbol\\pry_TDA_Arbol.csproj|c:\\users\\gomez\\downloads\\pry_tda_arbol\\pry_tda_arbol\\pry_tda_arbol\\frmalumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F03D35B-A0E0-474A-97D7-FE399E1EDFCC}|pry_TDA_Arbol\\pry_TDA_Arbol.csproj|solutionrelative:pry_tda_arbol\\frmalumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F03D35B-A0E0-474A-97D7-FE399E1EDFCC}|pry_TDA_Arbol\\pry_TDA_Arbol.csproj|c:\\users\\gomez\\downloads\\pry_tda_arbol\\pry_tda_arbol\\pry_tda_arbol\\carbol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F03D35B-A0E0-474A-97D7-FE399E1EDFCC}|pry_TDA_Arbol\\pry_TDA_Arbol.csproj|solutionrelative:pry_tda_arbol\\carbol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmAlumno.cs",
+              "DocumentMoniker": "C:\\Users\\gomez\\Downloads\\pry_TDA_Arbol\\pry_TDA_Arbol\\pry_TDA_Arbol\\frmAlumno.cs",
+              "RelativeDocumentMoniker": "pry_TDA_Arbol\\frmAlumno.cs",
+              "ToolTip": "C:\\Users\\gomez\\Downloads\\pry_TDA_Arbol\\pry_TDA_Arbol\\pry_TDA_Arbol\\frmAlumno.cs",
+              "RelativeToolTip": "pry_TDA_Arbol\\frmAlumno.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB0AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T17:34:04.845Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmAlumno.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\gomez\\Downloads\\pry_TDA_Arbol\\pry_TDA_Arbol\\pry_TDA_Arbol\\frmAlumno.cs",
+              "RelativeDocumentMoniker": "pry_TDA_Arbol\\frmAlumno.cs",
+              "ToolTip": "C:\\Users\\gomez\\Downloads\\pry_TDA_Arbol\\pry_TDA_Arbol\\pry_TDA_Arbol\\frmAlumno.cs [Dise\u00F1o]",
+              "RelativeToolTip": "pry_TDA_Arbol\\frmAlumno.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T17:36:20.028Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CArbol.cs",
+              "DocumentMoniker": "C:\\Users\\gomez\\Downloads\\pry_TDA_Arbol\\pry_TDA_Arbol\\pry_TDA_Arbol\\CArbol.cs",
+              "RelativeDocumentMoniker": "pry_TDA_Arbol\\CArbol.cs",
+              "ToolTip": "C:\\Users\\gomez\\Downloads\\pry_TDA_Arbol\\pry_TDA_Arbol\\pry_TDA_Arbol\\CArbol.cs",
+              "RelativeToolTip": "pry_TDA_Arbol\\CArbol.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAADAAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T17:33:04.687Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

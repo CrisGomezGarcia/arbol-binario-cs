@@ -1,0 +1,39 @@
+C:\Users\Cris_Gomez\Desktop\ExtraPracticas\pry_TDA_Arbol\pry_TDA_Arbol\bin\Debug\pry_TDA_Arbol.exe.config
+C:\Users\Cris_Gomez\Desktop\ExtraPracticas\pry_TDA_Arbol\pry_TDA_Arbol\bin\Debug\pry_TDA_Arbol.exe
+C:\Users\Cris_Gomez\Desktop\ExtraPracticas\pry_TDA_Arbol\pry_TDA_Arbol\bin\Debug\pry_TDA_Arbol.pdb
+C:\Users\Cris_Gomez\Desktop\ExtraPracticas\pry_TDA_Arbol\pry_TDA_Arbol\obj\Debug\pry_TDA_Arbol.csprojResolveAssemblyReference.cache
+C:\Users\Cris_Gomez\Desktop\ExtraPracticas\pry_TDA_Arbol\pry_TDA_Arbol\obj\Debug\pry_TDA_Arbol.Properties.Resources.resources
+C:\Users\Cris_Gomez\Desktop\ExtraPracticas\pry_TDA_Arbol\pry_TDA_Arbol\obj\Debug\pry_TDA_Arbol.csproj.GenerateResource.Cache
+C:\Users\Cris_Gomez\Desktop\ExtraPracticas\pry_TDA_Arbol\pry_TDA_Arbol\obj\Debug\pry_TDA_Arbol.exe
+C:\Users\Cris_Gomez\Desktop\ExtraPracticas\pry_TDA_Arbol\pry_TDA_Arbol\obj\Debug\pry_TDA_Arbol.pdb
+C:\Users\Cris_Gomez\Desktop\ExtraPracticas\pry_TDA_Arbol\pry_TDA_Arbol\obj\Debug\pry_TDA_Arbol.frmAlumno.resources
+E:\Respaldo Documentos\TIC\4 Cuatrimestre\Estructura de Datos\pry_TDA_Arbol\pry_TDA_Arbol\bin\Debug\pry_TDA_Arbol.exe.config
+E:\Respaldo Documentos\TIC\4 Cuatrimestre\Estructura de Datos\pry_TDA_Arbol\pry_TDA_Arbol\obj\Debug\pry_TDA_Arbol.exe
+E:\Respaldo Documentos\TIC\4 Cuatrimestre\Estructura de Datos\pry_TDA_Arbol\pry_TDA_Arbol\obj\Debug\pry_TDA_Arbol.pdb
+E:\Respaldo Documentos\TIC\4 Cuatrimestre\Estructura de Datos\pry_TDA_Arbol\pry_TDA_Arbol\bin\Debug\pry_TDA_Arbol.exe
+E:\Respaldo Documentos\TIC\4 Cuatrimestre\Estructura de Datos\pry_TDA_Arbol\pry_TDA_Arbol\bin\Debug\pry_TDA_Arbol.pdb
+E:\Respaldo Documentos\TIC\4 Cuatrimestre\Estructura de Datos\pry_TDA_Arbol\pry_TDA_Arbol\obj\Debug\pry_TDA_Arbol.csprojResolveAssemblyReference.cache
+E:\Respaldo Documentos\TIC\4 Cuatrimestre\Estructura de Datos\pry_TDA_Arbol\pry_TDA_Arbol\obj\Debug\pry_TDA_Arbol.frmAlumno.resources
+E:\Respaldo Documentos\TIC\4 Cuatrimestre\Estructura de Datos\pry_TDA_Arbol\pry_TDA_Arbol\obj\Debug\pry_TDA_Arbol.Properties.Resources.resources
+E:\Respaldo Documentos\TIC\4 Cuatrimestre\Estructura de Datos\pry_TDA_Arbol\pry_TDA_Arbol\obj\Debug\pry_TDA_Arbol.csproj.GenerateResource.Cache
+F:\Respaldo Documentos\TIC\TIC\4 Cuatrimestre\Estructura de Datos\pry_TDA_Arbol\pry_TDA_Arbol\bin\Debug\pry_TDA_Arbol.exe.config
+F:\Respaldo Documentos\TIC\TIC\4 Cuatrimestre\Estructura de Datos\pry_TDA_Arbol\pry_TDA_Arbol\bin\Debug\pry_TDA_Arbol.exe
+F:\Respaldo Documentos\TIC\TIC\4 Cuatrimestre\Estructura de Datos\pry_TDA_Arbol\pry_TDA_Arbol\bin\Debug\pry_TDA_Arbol.pdb
+F:\Respaldo Documentos\TIC\TIC\4 Cuatrimestre\Estructura de Datos\pry_TDA_Arbol\pry_TDA_Arbol\obj\Debug\pry_TDA_Arbol.csprojAssemblyReference.cache
+F:\Respaldo Documentos\TIC\TIC\4 Cuatrimestre\Estructura de Datos\pry_TDA_Arbol\pry_TDA_Arbol\obj\Debug\pry_TDA_Arbol.frmAlumno.resources
+F:\Respaldo Documentos\TIC\TIC\4 Cuatrimestre\Estructura de Datos\pry_TDA_Arbol\pry_TDA_Arbol\obj\Debug\pry_TDA_Arbol.Properties.Resources.resources
+F:\Respaldo Documentos\TIC\TIC\4 Cuatrimestre\Estructura de Datos\pry_TDA_Arbol\pry_TDA_Arbol\obj\Debug\pry_TDA_Arbol.csproj.GenerateResource.cache
+F:\Respaldo Documentos\TIC\TIC\4 Cuatrimestre\Estructura de Datos\pry_TDA_Arbol\pry_TDA_Arbol\obj\Debug\pry_TDA_Arbol.csproj.CoreCompileInputs.cache
+F:\Respaldo Documentos\TIC\TIC\4 Cuatrimestre\Estructura de Datos\pry_TDA_Arbol\pry_TDA_Arbol\obj\Debug\pry_TDA_Arbol.exe
+F:\Respaldo Documentos\TIC\TIC\4 Cuatrimestre\Estructura de Datos\pry_TDA_Arbol\pry_TDA_Arbol\obj\Debug\pry_TDA_Arbol.pdb
+C:\Users\gomez\Downloads\pry_TDA_Arbol\pry_TDA_Arbol\pry_TDA_Arbol\bin\Debug\pry_TDA_Arbol.exe.config
+C:\Users\gomez\Downloads\pry_TDA_Arbol\pry_TDA_Arbol\pry_TDA_Arbol\bin\Debug\pry_TDA_Arbol.exe
+C:\Users\gomez\Downloads\pry_TDA_Arbol\pry_TDA_Arbol\pry_TDA_Arbol\bin\Debug\pry_TDA_Arbol.pdb
+C:\Users\gomez\Downloads\pry_TDA_Arbol\pry_TDA_Arbol\pry_TDA_Arbol\obj\Debug\pry_TDA_Arbol.csproj.AssemblyReference.cache
+C:\Users\gomez\Downloads\pry_TDA_Arbol\pry_TDA_Arbol\pry_TDA_Arbol\obj\Debug\pry_TDA_Arbol.exe.config
+C:\Users\gomez\Downloads\pry_TDA_Arbol\pry_TDA_Arbol\pry_TDA_Arbol\obj\Debug\pry_TDA_Arbol.frmAlumno.resources
+C:\Users\gomez\Downloads\pry_TDA_Arbol\pry_TDA_Arbol\pry_TDA_Arbol\obj\Debug\pry_TDA_Arbol.Properties.Resources.resources
+C:\Users\gomez\Downloads\pry_TDA_Arbol\pry_TDA_Arbol\pry_TDA_Arbol\obj\Debug\pry_TDA_Arbol.csproj.GenerateResource.cache
+C:\Users\gomez\Downloads\pry_TDA_Arbol\pry_TDA_Arbol\pry_TDA_Arbol\obj\Debug\pry_TDA_Arbol.csproj.CoreCompileInputs.cache
+C:\Users\gomez\Downloads\pry_TDA_Arbol\pry_TDA_Arbol\pry_TDA_Arbol\obj\Debug\pry_TDA_Arbol.exe
+C:\Users\gomez\Downloads\pry_TDA_Arbol\pry_TDA_Arbol\pry_TDA_Arbol\obj\Debug\pry_TDA_Arbol.pdb
